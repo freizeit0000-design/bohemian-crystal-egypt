@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bohemiancrystalegypt.work.gd/sitemap.xml
